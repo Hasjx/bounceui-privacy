@@ -6,8 +6,8 @@ This public repository hosts the App Store Privacy Policy and Support web pages 
 
 ### Dayfetti
 
-- **Privacy Policy**: [Dayfetti privacy](https://hasjx.github.io/bounceui-privacy/dayfetti-privacy.html)
-- **Support & Feedback**: [Dayfetti support](https://hasjx.github.io/bounceui-privacy/dayfetti-support.html)
+- **Privacy Policy**: [Dayfetti privacy](https://fromhaz.com/dayfetti-privacy) (moved; the old page redirects)
+- **Support & Feedback**: [Dayfetti support](https://fromhaz.com/dayfetti-support) (moved; the old page redirects)
 
 ### Urdu Nest
 
@@ -31,8 +31,8 @@ This public repository hosts the App Store Privacy Policy and Support web pages 
 
 ## Contents
 
-- `dayfetti-privacy.html` — Dayfetti local storage, photo, Calendar, reminder and purchase privacy
-- `dayfetti-support.html` — Dayfetti countdown, memory, widget, recovery and Pro help
+- `dayfetti-privacy.html` — redirect to fromhaz.com/dayfetti-privacy
+- `dayfetti-support.html` — redirect to fromhaz.com/dayfetti-support
 
 - `urdu-nest-privacy.html` — Urdu Nest native iOS privacy policy
 - `urdu-nest-support.html` — Urdu Nest support, Roman-first learning and offline progress help
