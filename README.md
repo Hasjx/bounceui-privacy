@@ -20,7 +20,8 @@ This public repository hosts the App Store Privacy Policy and Support web pages 
 - **Support & Feedback**: [https://hasjx.github.io/bounceui-privacy/ringo-support.html](https://hasjx.github.io/bounceui-privacy/ringo-support.html)
 
 ### HopSites
-- **Privacy Policy**: [https://hasjx.github.io/bounceui-privacy/hopsites-privacy.html](https://hasjx.github.io/bounceui-privacy/hopsites-privacy.html)
+- **Privacy Policy**: moved to [https://fromhaz.com/hopsites-privacy](https://fromhaz.com/hopsites-privacy) (the old page redirects)
+- **Terms of Use**: [https://fromhaz.com/hopsites-terms](https://fromhaz.com/hopsites-terms)
 - **Direct Alias**: [https://hasjx.github.io/bounceui-privacy/hopsites.html](https://hasjx.github.io/bounceui-privacy/hopsites.html)
 - **Support & Feedback**: [https://hasjx.github.io/bounceui-privacy/hopsites-support.html](https://hasjx.github.io/bounceui-privacy/hopsites-support.html)
 
@@ -40,7 +41,7 @@ This public repository hosts the App Store Privacy Policy and Support web pages 
 - `ringo-privacy.html` — Ringo Privacy Policy
 - `ringo-support.html` — Ringo Support & gameplay help
 
-- `hopsites-privacy.html` — HopSites Privacy Policy
+- `hopsites-privacy.html` — redirects to fromhaz.com/hopsites-privacy
 - `hopsites-support.html` — HopSites Support & FAQ page
 - `hopsites.html` — HopSites quick alias redirect
 - `index.html` — BounceUI Privacy Policy (root landing page)
